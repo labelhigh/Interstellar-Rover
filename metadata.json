@@ -1,0 +1,5 @@
+{
+  "name": "星際漫遊者 (Interstellar Rover)",
+  "description": "一個使用 Three.js 和 React 創建的視覺上引人入勝的動態太陽系場景。所有天體的外觀都由程式碼實時生成，不載入任何外部圖片。",
+  "requestFramePermissions": []
+}
